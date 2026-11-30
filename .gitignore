@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+fabichess.db
+imports/
+bin/stockfish
+.DS_Store
