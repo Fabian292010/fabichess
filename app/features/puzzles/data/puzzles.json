@@ -1,0 +1,581 @@
+{
+  "source": "Lichess puzzle database (CC0), sampled via lichess.org/api/puzzle/next on 2026-11-30; ratings are official Lichess puzzle ratings. Small curated sample only — not the whole database.",
+  "puzzles": [
+    {
+      "id": "hUu6G",
+      "fen": "r2r2k1/pR3pp1/5bbp/q7/4P3/2P3P1/P1QB1PBP/4R1K1 b - - 0 1",
+      "rating": 1410,
+      "themes": [
+        "long",
+        "advantage",
+        "skewer",
+        "middlegame"
+      ],
+      "solution": [
+        "d8d2",
+        "c2d2",
+        "f6c3",
+        "d2e2",
+        "c3e1"
+      ],
+      "plays": 1371
+    },
+    {
+      "id": "INF4J",
+      "fen": "Q7/4k1p1/3r2Bp/pp2qP2/3p4/3R2PP/PP1n3K/2r5 w - - 1 1",
+      "rating": 1410,
+      "themes": [
+        "exposedKing",
+        "veryLong",
+        "middlegame",
+        "mateIn4"
+      ],
+      "solution": [
+        "a8e8",
+        "e7f6",
+        "e8f7",
+        "f6g5",
+        "h3h4",
+        "g5g4",
+        "g6h5"
+      ],
+      "plays": 4392
+    },
+    {
+      "id": "sDLMb",
+      "fen": "5rk1/1p2q1pp/p3p3/1p1bQ3/1P6/P7/1B3PPP/2R3K1 w - - 1 1",
+      "rating": 1413,
+      "themes": [
+        "short",
+        "crushing",
+        "endgame"
+      ],
+      "solution": [
+        "c1c7",
+        "e7c7",
+        "e5c7"
+      ],
+      "plays": 1275
+    },
+    {
+      "id": "Uhn8O",
+      "fen": "Q1b2rk1/p1qn1ppp/8/1B2b1B1/8/8/PPP2PP1/R3R2K b - - 0 1",
+      "rating": 1424,
+      "themes": [
+        "advantage",
+        "short",
+        "middlegame"
+      ],
+      "solution": [
+        "c8b7",
+        "a8b7",
+        "c7b7"
+      ],
+      "plays": 2965
+    },
+    {
+      "id": "35Tfd",
+      "fen": "r4rk1/pp3ppp/2p5/8/3RQPP1/7q/PPP5/2K1R3 w - - 0 1",
+      "rating": 1427,
+      "themes": [
+        "advantage",
+        "short",
+        "endgame"
+      ],
+      "solution": [
+        "e1h1",
+        "h3h1",
+        "e4h1"
+      ],
+      "plays": 5016
+    },
+    {
+      "id": "SOqyf",
+      "fen": "6rk/3p1prp/3PpQ2/5q2/pp6/1P4R1/P4PPP/2R3K1 w - - 1 1",
+      "rating": 1431,
+      "themes": [
+        "endgame",
+        "long",
+        "mateIn3",
+        "sacrifice",
+        "kingsideAttack"
+      ],
+      "solution": [
+        "f6g7",
+        "g8g7",
+        "c1c8",
+        "g7g8",
+        "g3g8"
+      ],
+      "plays": 3218
+    },
+    {
+      "id": "kSSum",
+      "fen": "r7/p3p1kp/1p3rp1/3QNq2/8/2P5/PP4P1/R2KR3 b - - 1 1",
+      "rating": 1433,
+      "themes": [
+        "middlegame",
+        "pin",
+        "advantage",
+        "short"
+      ],
+      "solution": [
+        "f6d6",
+        "d5d6",
+        "e7d6"
+      ],
+      "plays": 32469
+    },
+    {
+      "id": "4qJjl",
+      "fen": "r1b1kB1Q/pp2q3/2n3p1/3p1p2/8/3p4/PP2NPPP/R3K2R b KQq - 0 1",
+      "rating": 1441,
+      "themes": [
+        "oneMove",
+        "mateIn1",
+        "middlegame"
+      ],
+      "solution": [
+        "e7e2"
+      ],
+      "plays": 668
+    },
+    {
+      "id": "qQxU7",
+      "fen": "8/6pk/3pQP1p/2q5/4P3/2rP3P/1r3RP1/5RK1 b - - 0 1",
+      "rating": 1443,
+      "themes": [
+        "crushing",
+        "long",
+        "deflection",
+        "endgame"
+      ],
+      "solution": [
+        "b2f2",
+        "f1f2",
+        "c3c1",
+        "g1h2",
+        "c5f2"
+      ],
+      "plays": 7875
+    },
+    {
+      "id": "XelDG",
+      "fen": "r2qr1k1/p4ppp/2pp1n2/4p1B1/1bB1P1b1/2N1R3/PPP2PPP/R2Q2K1 w - - 1 1",
+      "rating": 1449,
+      "themes": [
+        "crushing",
+        "short",
+        "middlegame"
+      ],
+      "solution": [
+        "g5f6",
+        "g4d1",
+        "f6d8"
+      ],
+      "plays": 17083
+    },
+    {
+      "id": "AMypw",
+      "fen": "3r2k1/5pp1/n5p1/p1b2P2/2N1R1P1/P1K3Q1/2P4P/1q2R3 b - - 1 1",
+      "rating": 1450,
+      "themes": [
+        "mateIn2",
+        "middlegame",
+        "short",
+        "sacrifice"
+      ],
+      "solution": [
+        "c5b4",
+        "a3b4",
+        "b1b4"
+      ],
+      "plays": 3977
+    },
+    {
+      "id": "8H314",
+      "fen": "8/p7/R3P3/3K2k1/3p4/P1br4/8/8 w - - 0 1",
+      "rating": 1457,
+      "themes": [
+        "veryLong",
+        "clearance",
+        "endgame",
+        "advancedPawn",
+        "crushing",
+        "promotion"
+      ],
+      "solution": [
+        "e6e7",
+        "d3e3",
+        "a6e6",
+        "e3e6",
+        "d5e6",
+        "d4d3",
+        "e7e8q"
+      ],
+      "plays": 8651
+    },
+    {
+      "id": "EfZqG",
+      "fen": "1r4k1/ppp2ppp/3b2P1/6q1/3B4/1QP4P/P1P1r1P1/R4RK1 w - - 0 1",
+      "rating": 1457,
+      "themes": [
+        "mateIn2",
+        "middlegame",
+        "short",
+        "kingsideAttack"
+      ],
+      "solution": [
+        "b3f7",
+        "g8h8",
+        "f7g7"
+      ],
+      "plays": 3701
+    },
+    {
+      "id": "Qgdxp",
+      "fen": "r3r3/2R2p1k/p5p1/5q1p/5P2/1PQ3K1/P2P2PP/2R5 b - - 1 1",
+      "rating": 1462,
+      "themes": [
+        "endgame",
+        "long",
+        "mateIn3"
+      ],
+      "solution": [
+        "f5g4",
+        "g3f2",
+        "e8e2",
+        "f2g1",
+        "g4g2"
+      ],
+      "plays": 13635
+    },
+    {
+      "id": "09bcr",
+      "fen": "8/pp3Qpk/2p4p/5P1B/2Pnq2P/6PK/8/8 w - - 0 1",
+      "rating": 1462,
+      "themes": [
+        "short",
+        "endgame",
+        "mateIn2"
+      ],
+      "solution": [
+        "h5g6",
+        "h7h8",
+        "f7f8"
+      ],
+      "plays": 6798
+    },
+    {
+      "id": "d4y32",
+      "fen": "3R4/2q2p1k/4p1pp/n1N4n/3P4/r2BPP2/P1Q3K1/8 w - - 1 1",
+      "rating": 1462,
+      "themes": [
+        "middlegame",
+        "crushing",
+        "fork",
+        "long",
+        "sacrifice"
+      ],
+      "solution": [
+        "d3g6",
+        "f7g6",
+        "d8d7",
+        "c7d7",
+        "c5d7"
+      ],
+      "plays": 3071
+    },
+    {
+      "id": "UFmpZ",
+      "fen": "5rk1/pq3p2/1p2pQp1/2p1P1Rp/7P/2P5/P1Pr2P1/5RK1 w - - 1 1",
+      "rating": 1490,
+      "themes": [
+        "veryLong",
+        "endgame",
+        "crushing",
+        "fork"
+      ],
+      "solution": [
+        "g5g6",
+        "f7g6",
+        "f6f8",
+        "g8h7",
+        "f1f7",
+        "b7f7",
+        "f8f7"
+      ],
+      "plays": 1679
+    },
+    {
+      "id": "QIEI3",
+      "fen": "4R3/5N1k/6p1/n1B4p/1K1P4/4b1P1/4r3/8 b - - 1 1",
+      "rating": 1496,
+      "themes": [
+        "endgame",
+        "master",
+        "short",
+        "masterVsMaster",
+        "advantage",
+        "discoveredAttack"
+      ],
+      "solution": [
+        "e3d2",
+        "b4b5",
+        "e2e8"
+      ],
+      "plays": 6295
+    },
+    {
+      "id": "Ih5Q7",
+      "fen": "4rrk1/pp1q1pp1/2p4p/3npN2/3p4/3P4/PPP1QPPP/R3R1K1 w - - 0 1",
+      "rating": 1499,
+      "themes": [
+        "middlegame",
+        "short",
+        "crushing"
+      ],
+      "solution": [
+        "e2g4",
+        "d7f5",
+        "g4f5"
+      ],
+      "plays": 17822
+    },
+    {
+      "id": "YOJ6n",
+      "fen": "8/5K2/2Q5/8/7p/6qP/6k1/8 b - - 1 1",
+      "rating": 1507,
+      "themes": [
+        "master",
+        "short",
+        "crushing",
+        "endgame",
+        "queenEndgame"
+      ],
+      "solution": [
+        "g3f3",
+        "c6f3",
+        "g2f3"
+      ],
+      "plays": 2918
+    },
+    {
+      "id": "GWKYQ",
+      "fen": "1b3rk1/p4ppp/2Q5/3p1q2/4N3/2PK4/PP3P1P/3R1R2 b - - 1 1",
+      "rating": 1508,
+      "themes": [
+        "mateIn2",
+        "middlegame",
+        "short"
+      ],
+      "solution": [
+        "f5e4",
+        "d3d2",
+        "b8f4"
+      ],
+      "plays": 23808
+    },
+    {
+      "id": "eFl8o",
+      "fen": "rn4rk/p4p1p/1p5B/2pPp2N/2Pb4/2N4q/PPQ3RP/2K5 w - - 1 1",
+      "rating": 1511,
+      "themes": [
+        "middlegame",
+        "attraction",
+        "long",
+        "mateIn3",
+        "kingsideAttack"
+      ],
+      "solution": [
+        "g2g8",
+        "h8g8",
+        "h5f6",
+        "g8h8",
+        "c2h7"
+      ],
+      "plays": 9777
+    },
+    {
+      "id": "7MVD6",
+      "fen": "8/5k1p/2rn1pp1/8/2N3PP/1P6/K7/2R5 w - - 1 1",
+      "rating": 1516,
+      "themes": [
+        "endgame",
+        "short",
+        "advantage",
+        "discoveredAttack"
+      ],
+      "solution": [
+        "c4e5",
+        "f6e5",
+        "c1c6"
+      ],
+      "plays": 12243
+    },
+    {
+      "id": "n9UoE",
+      "fen": "7k/pp4p1/1q1pQ2p/4b3/2P1P3/8/5RPP/6K1 b - - 0 1",
+      "rating": 1520,
+      "themes": [
+        "deflection",
+        "endgame",
+        "long",
+        "mateIn3"
+      ],
+      "solution": [
+        "b6b1",
+        "f2f1",
+        "e5d4",
+        "g1h1",
+        "b1f1"
+      ],
+      "plays": 2445
+    },
+    {
+      "id": "jTyIY",
+      "fen": "2q2bk1/6pp/4p3/3pB3/2p5/3n1QP1/r5BP/5RK1 w - - 1 1",
+      "rating": 1527,
+      "themes": [
+        "deflection",
+        "middlegame",
+        "long",
+        "mateIn3"
+      ],
+      "solution": [
+        "f3f7",
+        "g8h8",
+        "f7f8",
+        "c8f8",
+        "f1f8"
+      ],
+      "plays": 4045
+    },
+    {
+      "id": "zqX9a",
+      "fen": "r1b1k2r/pppp1p1p/3q1np1/2bNP3/8/6N1/PPP3PP/R1BQKB1R b KQkq - 0 1",
+      "rating": 1530,
+      "themes": [
+        "exposedKing",
+        "advantage",
+        "long",
+        "opening"
+      ],
+      "solution": [
+        "d6e5",
+        "d1e2",
+        "e5e2",
+        "f1e2",
+        "f6d5"
+      ],
+      "plays": 15325
+    },
+    {
+      "id": "kZ2r3",
+      "fen": "8/8/2K2kp1/5n1p/2BP3P/6P1/8/8 b - - 1 1",
+      "rating": 1533,
+      "themes": [
+        "endgame",
+        "master",
+        "crushing",
+        "long"
+      ],
+      "solution": [
+        "f5d4",
+        "c6d5",
+        "d4f5",
+        "c4b5",
+        "f5g3"
+      ],
+      "plays": 6092
+    },
+    {
+      "id": "504So",
+      "fen": "2r2r2/p4P1k/8/3p4/PK1QbP2/1P2P3/1Bp3q1/R7 w - - 1 1",
+      "rating": 1544,
+      "themes": [
+        "mateIn2",
+        "middlegame",
+        "short",
+        "sacrifice"
+      ],
+      "solution": [
+        "a1h1",
+        "g2h1",
+        "d4g7"
+      ],
+      "plays": 110
+    },
+    {
+      "id": "OxbJ9",
+      "fen": "4r1k1/1p3p2/p1bBp1p1/4Pn2/6Qq/P1R5/1P3PP1/1B4K1 w - - 1 1",
+      "rating": 1545,
+      "themes": [
+        "middlegame",
+        "short",
+        "pin",
+        "crushing"
+      ],
+      "solution": [
+        "b1f5",
+        "h4g4",
+        "f5g4"
+      ],
+      "plays": 32164
+    },
+    {
+      "id": "XH844",
+      "fen": "6k1/3R4/pp1p4/3P1r2/P1P3p1/1P2B1b1/3Pr1P1/5RK1 b - - 1 1",
+      "rating": 1549,
+      "themes": [
+        "short",
+        "operaMate",
+        "attraction",
+        "endgame",
+        "mateIn2"
+      ],
+      "solution": [
+        "f5f1",
+        "g1f1",
+        "e2e1"
+      ],
+      "plays": 7730
+    },
+    {
+      "id": "07r2c",
+      "fen": "8/8/5P2/4p1K1/3kPnP1/8/5N1p/8 b - - 0 1",
+      "rating": 1573,
+      "themes": [
+        "deflection",
+        "endgame",
+        "advancedPawn",
+        "short",
+        "crushing",
+        "promotion",
+        "knightEndgame"
+      ],
+      "solution": [
+        "f4h3",
+        "f2h3",
+        "h2h1q"
+      ],
+      "plays": 623
+    },
+    {
+      "id": "drKr9",
+      "fen": "6k1/1b4pp/3Qpq2/1Bp5/5P2/2P1P3/7K/5R2 b - - 0 1",
+      "rating": 1580,
+      "themes": [
+        "short",
+        "endgame",
+        "mateIn2"
+      ],
+      "solution": [
+        "f6h4",
+        "h2g1",
+        "h4g3"
+      ],
+      "plays": 18770
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FabiChess — Entrenamiento</title>
+<link rel="manifest" href="/static/manifest.json">
+<meta name="theme-color" content="#0b0b0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="/static/icon-192.png">
+<link rel="stylesheet" href="/static/vendor/chessground/chessground.base.css">
+<link rel="stylesheet" href="/static/vendor/chessground/chessground.brown.css">
+<link rel="stylesheet" href="/static/vendor/chessground/chessground.cburnett.css">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0b0b0f; color: #f5f5f7; font-family: system-ui, sans-serif; }
+  header { padding: 16px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: .02em; }
+  h2 { font-size: 20px; margin: 24px 0 8px; }
+  h3 { font-size: 16px; margin: 12px 0 4px; }
+  #games, #plan, #puzzles, #explorer { width: min(92vw, 520px); }
+  #games-list, #explorer-list { list-style: none; padding: 0; }
+  #games-list li, #explorer-list li { padding: 8px; border-bottom: 1px solid #26262e; cursor: pointer; }
+  #games-list li:hover { background: #1a1a21; }
+  #review-moves { columns: 2; font-size: 14px; }
+  #review-moves li { cursor: pointer; padding: 2px 0; }
+  #review-moves li.jump { background: #2a2140; }
+  input { background: #26262e; color: #f5f5f7; border: 1px solid #3a3a44; border-radius: 8px; padding: 10px 12px; }
+  .sub { color: #a78bfa; margin-top: 4px; }
+  main { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 0 16px 32px; }
+  .cg-wrap { width: min(92vw, 520px); aspect-ratio: 1; }
+  .controls { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; }
+  button, select { background: #8b5cf6; color: #0b0b0f; border: 0; border-radius: 8px; padding: 10px 14px; font-weight: 700; }
+  button.secondary { background: #26262e; color: #f5f5f7; }
+  #status { min-height: 1.4em; color: #c4b5fd; text-align: center; }
+  .note { color: #8e8e96; font-size: 13px; max-width: 520px; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>FabiChess</h1>
+  <div class="sub">Tu entrenamiento — Gambito de Dama</div>
+</header>
+<main>
+  <div class="cg-wrap" id="board"></div>
+  <div id="status">Tu turno: juega con blancas.</div>
+  <div class="controls">
+    <label for="elo">Rival (Elo)</label>
+    <select id="elo">
+      <option value="800">800</option>
+      <option value="840" selected>840</option>
+      <option value="1000">1000</option>
+      <option value="1200">1200</option>
+      <option value="1500">1500</option>
+      <option value="1900">1900</option>
+    </select>
+    <button id="new-game">Nueva partida</button>
+    <button id="analyse" class="secondary">Analizar posición</button>
+  </div>
+  <p class="note">Sparring con Stockfish limitado por nivel (no es Maia 3).
+  El motor corre en el servidor: sin conexión no hay análisis nuevo.</p>
+  <p class="note" id="eval"></p>
+
+  <section id="games">
+    <h2>Mis partidas de Chess.com</h2>
+    <div class="controls">
+      <input id="games-user" value="Chesslayer15" aria-label="Usuario de Chess.com">
+      <button id="import-games">Importar partidas</button>
+    </div>
+    <p class="note" id="games-status"></p>
+    <ul id="games-list"></ul>
+    <div id="review" hidden>
+      <h3 id="review-title"></h3>
+      <p class="note" id="review-precision"></p>
+      <div class="controls">
+        <button class="secondary" data-filter="all">Todas</button>
+        <button class="secondary" data-filter="mistakes">Errores</button>
+        <button class="secondary" data-filter="brilliant">Brillantes</button>
+        <button id="analyse-game">Analizar partida</button>
+        <button id="narrate" class="secondary">Narración de Aurelio</button>
+      </div>
+      <p class="note" id="narration"></p>
+      <ol id="review-moves"></ol>
+    </div>
+  </section>
+
+  <section id="plan">
+    <h2>Plan de 84 días</h2>
+    <p class="note" id="plan-status"></p>
+    <h3 id="plan-today-title"></h3>
+    <p class="note" id="plan-today-lesson"></p>
+    <div class="controls">
+      <button id="plan-done">Marcar día como hecho</button>
+    </div>
+  </section>
+
+  <section id="puzzles">
+    <h2>Puzzles</h2>
+    <div class="controls">
+      <select id="puzzle-theme" aria-label="Tema del puzzle">
+        <option value="">Cualquier tema</option>
+        <option value="mateIn1">Mate en 1</option>
+        <option value="mateIn2">Mate en 2</option>
+        <option value="mateIn3">Mate en 3</option>
+        <option value="fork">Horquilla</option>
+        <option value="pin">Clavada</option>
+        <option value="sacrifice">Sacrificio</option>
+        <option value="skewer">Rayos X</option>
+        <option value="discoveredAttack">Ataque descubierto</option>
+        <option value="deflection">Desviación</option>
+      </select>
+      <button id="new-puzzle">Nuevo puzzle</button>
+      <button id="exit-puzzle" class="secondary" hidden>Salir del puzzle</button>
+    </div>
+    <p class="note" id="puzzle-status">Toca «Nuevo puzzle» y resuélvelo en el tablero.</p>
+  </section>
+
+  <section id="explorer">
+    <h2>Explorador de posiciones</h2>
+    <div class="controls">
+      <input id="explorer-fen" aria-label="FEN de la posición" size="40">
+      <select id="explorer-rating" aria-label="Rango de Elo">
+        <option value="">Todos los niveles</option>
+        <option value="0-1000">0-1000</option>
+        <option value="1100-2000">1100-2000</option>
+        <option value="2100-2400">2100-2400</option>
+      </select>
+      <button id="explore">Explorar</button>
+      <button id="explore-board" class="secondary">Usar posición del tablero</button>
+    </div>
+    <p class="note" id="explorer-status"></p>
+    <ul id="explorer-list"></ul>
+  </section>
+</main>
+<script type="module" src="/static/app.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/static/sw.js').catch(() => {});
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,1094 @@
+[
+  {
+    "day": 1,
+    "month": 1,
+    "week": 1,
+    "title": "Bienvenido al Gambito de Dama",
+    "type": "lección",
+    "lesson": "Tu apertura es 1.d4 d5 2.c4: ofreces el peón c para desviar el peón d negro y quedarte el centro con e4. No es un gambito de verdad: si te lo aceptan, recuperas el peón.",
+    "focus": "La idea de 2.c4",
+    "exercises": [
+      "Juega 5 partidas rápidas empezando 1.d4 d5 2.c4",
+      "Anota qué hace tu rival tras 2.c4"
+    ]
+  },
+  {
+    "day": 2,
+    "month": 1,
+    "week": 1,
+    "title": "Gambito aceptado: recupera el peón",
+    "type": "lección",
+    "lesson": "Tras 2...dxc4 juega 3.e3 y luego Axc4: desarrollas, recuperas el peón y tienes el centro. No persigas el peón con la dama.",
+    "focus": "3.e3 y Axc4",
+    "exercises": [
+      "Repite la línea 2...dxc4 3.e3 hasta que salga sola",
+      "Puzzle: mate en 1"
+    ]
+  },
+  {
+    "day": 3,
+    "month": 1,
+    "week": 1,
+    "title": "Gambito rechazado: el centro es tuyo",
+    "type": "lección",
+    "lesson": "Tras 2...e6 juega 3.Cc3 Cf6 4.Ag5: presión sobre f6 y desarrollo natural. Tu plan es e3, Cf3, Ad3 y enroque corto.",
+    "focus": "Desarrollo con Ag5",
+    "exercises": [
+      "Juega la línea rechazada contra el motor",
+      "Anota tu plan en 3 jugadas antes de mover"
+    ]
+  },
+  {
+    "day": 4,
+    "month": 1,
+    "week": 1,
+    "title": "Desarrollo: caballos antes que alfiles",
+    "type": "táctica",
+    "lesson": "En la apertura, desarrolla caballos, luego alfiles, enroca, y solo entonces pelea por el centro. Cada jugada de peón sin plan es un tiempo perdido.",
+    "focus": "Orden de desarrollo",
+    "exercises": [
+      "10 puzzles de mate en 1",
+      "Revisa tu última partida: ¿desarrollaste en orden?"
+    ]
+  },
+  {
+    "day": 5,
+    "month": 1,
+    "week": 1,
+    "title": "El centro con e4",
+    "type": "lección",
+    "lesson": "El sueño del Gambito de Dama es jugar e4: dos peones centrales, piezas libres y ataque. Prepáralo con e3, Ad3 y Cc3; no lo fuerces si te deja el peón d débil.",
+    "focus": "Preparar e4",
+    "exercises": [
+      "Juega 3 partidas buscando e4",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 6,
+    "month": 1,
+    "week": 1,
+    "title": "Tu primer repertorio: 5 jugadas",
+    "type": "práctica",
+    "lesson": "Hoy memoriza tu línea: 1.d4 d5 2.c4 e6 3.Cc3 Cf6 4.Ag5 Ae7 5.e3. Cinco jugadas que ya sabes jugar. Lo demás es ajedrez, no memoria.",
+    "focus": "Línea principal",
+    "exercises": [
+      "Repite la línea 10 veces contra el motor",
+      "Juega 2 partidas rápidas con ella"
+    ]
+  },
+  {
+    "day": 7,
+    "month": 1,
+    "week": 1,
+    "title": "Repaso de la semana",
+    "type": "repaso",
+    "lesson": "Repite en voz alta: qué es el gambito, qué haces si te lo aceptan, qué haces si te lo rechazan. Si lo explicas, lo sabes.",
+    "focus": "Explicar el plan",
+    "exercises": [
+      "Juega una partida lenta aplicando lo de la semana",
+      "Marca tus dudas para la próxima semana"
+    ]
+  },
+  {
+    "day": 8,
+    "month": 1,
+    "week": 2,
+    "title": "Qué es el peón d aislado",
+    "type": "lección",
+    "lesson": "Cuando cambias c por d, tu peón d queda solo, sin peones amigos al lado. Es débil al final, pero te da casillas, líneas abiertas y ataque en el medio juego.",
+    "focus": "Ventajas y riesgos del peón d",
+    "exercises": [
+      "Busca 3 partidas modelo con peón d aislado",
+      "Puzzle: horquilla"
+    ]
+  },
+  {
+    "day": 9,
+    "month": 1,
+    "week": 2,
+    "title": "El peón d aislado ataca",
+    "type": "lección",
+    "lesson": "Con el peón en d4, tus piezas miran al rey negro: d5 es tu salto, e5 tu amenaza. Juega Ag5, Dd2 y Td1: todo apunta al mismo sitio.",
+    "focus": "Plan de ataque con d4",
+    "exercises": [
+      "Juega 2 partidas buscando el avance d5",
+      "Puzzle: clavada"
+    ]
+  },
+  {
+    "day": 10,
+    "month": 1,
+    "week": 2,
+    "title": "Defender el peón d",
+    "type": "táctica",
+    "lesson": "El peón d aislado se defiende con piezas, no con peones: Td1, Dd2 y el alfil lo sostienen. Si tu rival lo ataca con todo, cambia piezas y quédate su debilidad.",
+    "focus": "Defensa con piezas",
+    "exercises": [
+      "10 puzzles de mate en 2",
+      "Revisa una partida: ¿perdiste el peón d por nada?"
+    ]
+  },
+  {
+    "day": 11,
+    "month": 1,
+    "week": 2,
+    "title": "Cuándo cambiar el peón d",
+    "type": "lección",
+    "lesson": "Avanza d5 cuando ganes espacio o abras líneas para tus piezas. No lo avances para perderlo: un peón aislado que avanza y muere deja un agujero.",
+    "focus": "El avance d5",
+    "exercises": [
+      "Juega contra el motor y prueba d5 en 3 momentos",
+      "Anota cuándo funcionó y cuándo no"
+    ]
+  },
+  {
+    "day": 12,
+    "month": 1,
+    "week": 2,
+    "title": "El peón d en el final",
+    "type": "lección",
+    "lesson": "En el final el peón aislado es una debilidad: tu rival lo atacará y tu rey tendrá que defenderlo. Cambia damas solo si tu rey llega a tiempo.",
+    "focus": "Finales con peón d",
+    "exercises": [
+      "Puzzle: mate en 2",
+      "Estudia un final de torre con peón aislado"
+    ]
+  },
+  {
+    "day": 13,
+    "month": 1,
+    "week": 2,
+    "title": "Partidas modelo: el peón d",
+    "type": "práctica",
+    "lesson": "Mira una partida de un maestro con peón d aislado y copia su plan, no sus jugadas: dónde pone las torres, cuándo avanza, cuándo cambia.",
+    "focus": "Copiar el plan",
+    "exercises": [
+      "Juega 2 partidas rápidas con peón d aislado",
+      "Escribe tu plan en 2 frases"
+    ]
+  },
+  {
+    "day": 14,
+    "month": 1,
+    "week": 2,
+    "title": "Repaso: el peón d",
+    "type": "repaso",
+    "lesson": "Esta semana: qué es, cómo ataca, cómo se defiende, cuándo avanza. Si puedes explicarlo con el tablero delante, es tuyo.",
+    "focus": "Repaso semanal",
+    "exercises": [
+      "Juega una partida lenta",
+      "Haz 10 puzzles de tu tema más flojo"
+    ]
+  },
+  {
+    "day": 15,
+    "month": 1,
+    "week": 3,
+    "title": "Qué es el ataque de minorías",
+    "type": "lección",
+    "lesson": "Con menos peones en el flanco de dama, avanzas b5 para crearle una debilidad a tu rival en c6. No buscas ganar un peón: buscas un peón débil que atacar todo el final.",
+    "focus": "La idea de b5",
+    "exercises": [
+      "Juega la estructura del Gambito de Dama y prueba b5",
+      "Puzzle: pieza atrapada"
+    ]
+  },
+  {
+    "day": 16,
+    "month": 1,
+    "week": 3,
+    "title": "Preparar b5",
+    "type": "lección",
+    "lesson": "b5 se prepara: Tb1, a4 para quitarle la casilla a su caballo, y Db3. Si avanzas b5 sin preparar, te lo frenan con a6 y te queda débil a ti.",
+    "focus": "Tb1, a4 y Db3",
+    "exercises": [
+      "Repite la preparación 5 veces contra el motor",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 17,
+    "month": 1,
+    "week": 3,
+    "title": "La debilidad en c6",
+    "type": "táctica",
+    "lesson": "Tras bxc6, el peón c6 queda atrás y débil. Tu plan cambia: torres a la columna c, dama a c2, y presión hasta el final. La debilidad se cobra en el final, no hoy.",
+    "focus": "Presión sobre c6",
+    "exercises": [
+      "10 puzzles de sacrificio",
+      "Revisa tu última partida: ¿dejaste alguna debilidad?"
+    ]
+  },
+  {
+    "day": 18,
+    "month": 1,
+    "week": 3,
+    "title": "Cuándo NO atacar con minorías",
+    "type": "lección",
+    "lesson": "Si tu rival ya jugó ...c5 y rompió el centro, el ataque de minorías pierde sentido: tu peón b queda débil y su centro avanza. Cambia de plan: juega en el centro.",
+    "focus": "Leer la posición",
+    "exercises": [
+      "Juega 2 partidas: una con b5 y una con ...c5 rival",
+      "Anota qué cambió"
+    ]
+  },
+  {
+    "day": 19,
+    "month": 1,
+    "week": 3,
+    "title": "El ataque de minorías en la práctica",
+    "type": "práctica",
+    "lesson": "Juega una partida lenta con un solo objetivo: llegar a b5 preparado. Da igual el resultado: si llegaste a b5 bien, la lección está hecha.",
+    "focus": "Objetivo único: b5",
+    "exercises": [
+      "Partida lenta con objetivo b5",
+      "Puzzle: mate en 3"
+    ]
+  },
+  {
+    "day": 20,
+    "month": 1,
+    "week": 3,
+    "title": "Estructuras del Gambito de Dama",
+    "type": "lección",
+    "lesson": "Tu apertura tiene 3 estructuras y solo 3: peón d aislado, ataque de minorías, y centro con peones en c y d. Reconoce cuál tienes antes de mover: cada una tiene su plan.",
+    "focus": "Reconocer la estructura",
+    "exercises": [
+      "Clasifica tus últimas 5 partidas por estructura",
+      "Puzzle: horquilla"
+    ]
+  },
+  {
+    "day": 21,
+    "month": 1,
+    "week": 3,
+    "title": "Repaso del mes: estructuras",
+    "type": "repaso",
+    "lesson": "Tres estructuras, tres planes. Si sabes en cuál estás, sabes qué jugar. El resto del mes es practicarlo hasta que salga solo.",
+    "focus": "Tres estructuras",
+    "exercises": [
+      "Juega 2 partidas rápidas",
+      "Haz 10 puzzles mezclados"
+    ]
+  },
+  {
+    "day": 22,
+    "month": 1,
+    "week": 4,
+    "title": "Tu repertorio con negras: la Eslava",
+    "type": "lección",
+    "lesson": "Con negras juegas la Eslava: 1.d4 d5 2.c4 c6. Sólida, con el mismo espíritu: centro firme, desarrollo tranquilo y contrajuego con ...e5 o ...c5.",
+    "focus": "La Eslava en 5 jugadas",
+    "exercises": [
+      "Aprende 1.d4 d5 2.c4 c6 3.Cf3 Cf6 4.Cc3 dxc4",
+      "Juega 2 partidas con negras"
+    ]
+  },
+  {
+    "day": 23,
+    "month": 1,
+    "week": 4,
+    "title": "Qué hacer si te juegan 1.e4",
+    "type": "lección",
+    "lesson": "Si te juegan 1.e4, no entres en pánico: juega tu defensa sólida y busca el mismo plan, centro firme y desarrollo. Tu apertura no define tu juego: tu plan sí.",
+    "focus": "Contra 1.e4",
+    "exercises": [
+      "Juega 2 partidas contra 1.e4",
+      "Puzzle: clavada"
+    ]
+  },
+  {
+    "day": 24,
+    "month": 1,
+    "week": 4,
+    "title": "Revisar tus partidas: el método",
+    "type": "lección",
+    "lesson": "Revisa cada partida con 3 preguntas: ¿qué jugada cambió la partida?, ¿qué error repetí?, ¿qué haría distinto? Sin eso, jugar más no te hace mejor.",
+    "focus": "Tres preguntas",
+    "exercises": [
+      "Revisa tu última partida con el análisis",
+      "Apunta tu error más repetido"
+    ]
+  },
+  {
+    "day": 25,
+    "month": 1,
+    "week": 4,
+    "title": "Tu error más repetido",
+    "type": "táctica",
+    "lesson": "Mira tus últimos análisis: el error que más se repite es tu tema de la semana. Hoy solo trabajas eso: ni aperturas ni finales, tu error.",
+    "focus": "Atacar tu error",
+    "exercises": [
+      "15 puzzles de tu tema más flojo",
+      "Juega buscando no repetirlo"
+    ]
+  },
+  {
+    "day": 26,
+    "month": 1,
+    "week": 4,
+    "title": "Chequeo de errores en dos pasos",
+    "type": "lección",
+    "lesson": "Antes de cada jugada, dos pasos: 1) ¿qué amenaza mi rival si muevo esto? 2) ¿dejo alguna pieza colgando? Dos segundos que salvan partidas.",
+    "focus": "Chequeo en dos pasos",
+    "exercises": [
+      "Juega 3 partidas lentas con el chequeo siempre",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 27,
+    "month": 1,
+    "week": 4,
+    "title": "Partida modelo: el Gambito de Dama",
+    "type": "práctica",
+    "lesson": "Estudia una partida modelo completa del Gambito de Dama y juega sus 20 primeras jugadas contra el motor. Copia el plan, no las jugadas.",
+    "focus": "Partida modelo",
+    "exercises": [
+      "Repite la partida modelo 2 veces",
+      "Juega una rápida con su plan"
+    ]
+  },
+  {
+    "day": 28,
+    "month": 1,
+    "week": 4,
+    "title": "Fin del mes 1: examen",
+    "type": "repaso",
+    "lesson": "Mes 1 hecho: sabes tu apertura, tus 3 estructuras y tu chequeo de errores. Mañana empieza el ataque al rey. Celebra: llevas 28 días seguidos.",
+    "focus": "Examen del mes 1",
+    "exercises": [
+      "Juega una partida lenta aplicando todo",
+      "Escribe qué mejoró en tu juego"
+    ]
+  },
+  {
+    "day": 29,
+    "month": 2,
+    "week": 5,
+    "title": "El centro es la base del ataque",
+    "type": "lección",
+    "lesson": "Nadie ataca al rey con el centro perdido. Primero peones en d4 y e4, piezas desarrolladas y rey seguro. El ataque empieza cuando el centro es tuyo.",
+    "focus": "Centro antes que ataque",
+    "exercises": [
+      "Juega 2 partidas: gana el centro primero",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 30,
+    "month": 2,
+    "week": 5,
+    "title": "Piezas hacia el rey",
+    "type": "lección",
+    "lesson": "El ataque al rey es llevar piezas: caballo a f5, alfil a la diagonal, dama a h5, torre a la columna abierta. Si tus piezas miran al otro flanco, no hay ataque.",
+    "focus": "Apuntar las piezas",
+    "exercises": [
+      "Juega buscando llevar 3 piezas al flanco de rey",
+      "Puzzle: sacrificio"
+    ]
+  },
+  {
+    "day": 31,
+    "month": 2,
+    "week": 5,
+    "title": "El enroque rival: tu objetivo",
+    "type": "táctica",
+    "lesson": "Cuando tu rival enroca corto, su rey tiene 3 defensores: f7, g7 y h7. Tu trabajo es quitar uno: cámbialo, sácrificate por él o ábrele la columna.",
+    "focus": "Los 3 defensores",
+    "exercises": [
+      "10 puzzles de ataque al rey",
+      "Revisa una partida: ¿atacaste al defensor correcto?"
+    ]
+  },
+  {
+    "day": 32,
+    "month": 2,
+    "week": 5,
+    "title": "Abrir líneas hacia el rey",
+    "type": "lección",
+    "lesson": "El ataque necesita líneas abiertas: avanza el peón h, cambia el alfil defensor o abre la columna con un sacrificio. Sin líneas, tus piezas miran un muro.",
+    "focus": "Abrir la posición",
+    "exercises": [
+      "Juega 2 partidas buscando abrir líneas",
+      "Puzzle: mate en 3"
+    ]
+  },
+  {
+    "day": 33,
+    "month": 2,
+    "week": 5,
+    "title": "Cuándo atacar y cuándo no",
+    "type": "lección",
+    "lesson": "Ataca si tienes más piezas en ese flanco y el centro cerrado. No ataques si tu propio rey está expuesto o si tu rival te puede dar mate primero.",
+    "focus": "El semáforo del ataque",
+    "exercises": [
+      "Juega 3 partidas: ataca solo con semáforo en verde",
+      "Anota cuándo te equivocaste"
+    ]
+  },
+  {
+    "day": 34,
+    "month": 2,
+    "week": 5,
+    "title": "Ataque al rey en tus partidas",
+    "type": "práctica",
+    "lesson": "Busca en tus partidas un momento en que pudiste atacar al rey y no lo hiciste. Juega esa posición contra el motor 3 veces.",
+    "focus": "Ocasión perdida",
+    "exercises": [
+      "Repite la posición 3 veces",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 35,
+    "month": 2,
+    "week": 5,
+    "title": "Repaso: el ataque",
+    "type": "repaso",
+    "lesson": "Centro tuyo, piezas apuntando, un defensor menos, líneas abiertas. Cuatro condiciones; si faltan dos, no hay ataque: hay ilusión.",
+    "focus": "Cuatro condiciones",
+    "exercises": [
+      "Juega una partida lenta",
+      "Haz 10 puzzles de ataque"
+    ]
+  },
+  {
+    "day": 36,
+    "month": 2,
+    "week": 6,
+    "title": "El sacrificio en f7: la idea",
+    "type": "lección",
+    "lesson": "Axf7+ o Cxf7: entregas una pieza por el peón que defiende al rey. Si el rey tiene que capturar, queda expuesto en el centro. Si no captura, ganaste un peón y una posición.",
+    "focus": "Axf7+ y Cxf7",
+    "exercises": [
+      "Puzzle: sacrificio en f7",
+      "Juega la idea contra el motor"
+    ]
+  },
+  {
+    "day": 37,
+    "month": 2,
+    "week": 6,
+    "title": "Las 4 condiciones del sacrificio",
+    "type": "lección",
+    "lesson": "Antes de sacrificar en f7 o h7, comprueba las 4: 1) tu dama llega al ataque, 2) tienes otra pieza que se suma, 3) el rey rival no escapa, 4) calculaste la captura. Si falta una, no hay sacrificio: hay regalo.",
+    "focus": "Chequeo de 4 condiciones",
+    "exercises": [
+      "Memoriza las 4 condiciones",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 38,
+    "month": 2,
+    "week": 6,
+    "title": "Sacrificio en h7: Axh7+",
+    "type": "táctica",
+    "lesson": "Axh7+ es el sacrificio clásico contra el enroque corto: el rey captura, tu dama entra con Dh5 y el caballo salta a g5. Calcula hasta el mate o no lo juegues.",
+    "focus": "Axh7+ y Dh5",
+    "exercises": [
+      "10 puzzles de sacrificio en h7",
+      "Calcula la línea completa antes de mover"
+    ]
+  },
+  {
+    "day": 39,
+    "month": 2,
+    "week": 6,
+    "title": "Cuando el sacrificio falla",
+    "type": "lección",
+    "lesson": "Un sacrificio mal calculado te deja una pieza abajo y perdido. Por eso el chequeo existe: si no ves la continuación hasta el final, juega la jugada sólida y espera.",
+    "focus": "No regalar piezas",
+    "exercises": [
+      "Revisa una partida donde sacrificaste mal",
+      "Juega 2 partidas sin sacrificar"
+    ]
+  },
+  {
+    "day": 40,
+    "month": 2,
+    "week": 6,
+    "title": "El sacrificio posicional",
+    "type": "lección",
+    "lesson": "No todo sacrificio busca mate: a veces entregas un peón por iniciativa, por casillas o por un final ganado. Si la compensación es clara, el sacrificio es bueno.",
+    "focus": "Compensación clara",
+    "exercises": [
+      "Puzzle: sacrificio",
+      "Juega una partida buscando iniciativa, no material"
+    ]
+  },
+  {
+    "day": 41,
+    "month": 2,
+    "week": 6,
+    "title": "Calcula como un motor: 3 jugadas",
+    "type": "práctica",
+    "lesson": "Antes de sacrificar, calcula 3 jugadas tuyas y 3 de tu rival, en voz alta. Si te pierdes en la segunda, la jugada no está calculada: no la hagas.",
+    "focus": "Cálculo en voz alta",
+    "exercises": [
+      "Calcula 3 puzzles sin mover las piezas",
+      "Juega una lenta calculando todo"
+    ]
+  },
+  {
+    "day": 42,
+    "month": 2,
+    "week": 6,
+    "title": "Repaso: sacrificar con cabeza",
+    "type": "repaso",
+    "lesson": "Sacrifica solo si lo calculas claro: esa es tu regla desde el primer día. Esta semana la convertiste en un chequeo de 4 condiciones.",
+    "focus": "Regla de oro",
+    "exercises": [
+      "Juega una partida lenta",
+      "Haz 10 puzzles de sacrificio"
+    ]
+  },
+  {
+    "day": 43,
+    "month": 2,
+    "week": 7,
+    "title": "Cálculo: candidatos primero",
+    "type": "lección",
+    "lesson": "Calcular no es mirar todas las jugadas: es elegir 2-3 candidatas y calcular cada una hasta el final. Primero las jugadas forzadas: jaques, capturas y amenazas.",
+    "focus": "Jaque, captura, amenaza",
+    "exercises": [
+      "Calcula 5 puzzles eligiendo candidatas primero",
+      "Puzzle: mate en 3"
+    ]
+  },
+  {
+    "day": 44,
+    "month": 2,
+    "week": 7,
+    "title": "La defensa: cambiar piezas",
+    "type": "lección",
+    "lesson": "Cuando te atacan, cambia piezas: cada cambio quita un atacante. Cambia damas si tu rey está en peligro; sin damas no hay mate.",
+    "focus": "Cambiar para defender",
+    "exercises": [
+      "Juega 2 partidas defendiendo con cambios",
+      "Puzzle: defensa"
+    ]
+  },
+  {
+    "day": 45,
+    "month": 2,
+    "week": 7,
+    "title": "Defensa pragmática: devolver material",
+    "type": "táctica",
+    "lesson": "Si estás atacado, devolver un peón por seguridad no es perder: es comprar tiempo. Un peón menos con rey seguro vale más que un peón más con mate en 2.",
+    "focus": "Devolver para sobrevivir",
+    "exercises": [
+      "10 puzzles de defensa",
+      "Revisa una partida: ¿pudiste devolver material?"
+    ]
+  },
+  {
+    "day": 46,
+    "month": 2,
+    "week": 7,
+    "title": "El contraataque",
+    "type": "lección",
+    "lesson": "La mejor defensa a veces es atacar al otro lado: si tu rival metió todo en tu flanco, su rey está solo. Un jaque en el momento justo cambia la partida.",
+    "focus": "Contraatacar",
+    "exercises": [
+      "Juega buscando el contraataque",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 47,
+    "month": 2,
+    "week": 7,
+    "title": "No te enamores de tu ataque",
+    "type": "lección",
+    "lesson": "Si tu ataque se frenó, no sigas empujando: reagrupa, cambia piezas y juega la posición. El que sigue atacando sin piezas pierde.",
+    "focus": "Reagrupar",
+    "exercises": [
+      "Juega 2 partidas: si el ataque se frena, cambia de plan",
+      "Anota cuándo lo lograste"
+    ]
+  },
+  {
+    "day": 48,
+    "month": 2,
+    "week": 7,
+    "title": "Táctica por temas: clavadas",
+    "type": "práctica",
+    "lesson": "Hoy solo clavadas: 20 minutos de puzzles de clavada, en orden, sin saltar. La táctica se entrena por temas, no mezclada.",
+    "focus": "Tema: clavadas",
+    "exercises": [
+      "20 minutos de puzzles de clavada",
+      "Juega una rápida buscando clavar"
+    ]
+  },
+  {
+    "day": 49,
+    "month": 2,
+    "week": 7,
+    "title": "Repaso: cálculo y defensa",
+    "type": "repaso",
+    "lesson": "Calcula candidatas, defiende cambiando, devuelve si hace falta, contraataca si puedes. La defensa sólida también se entrena.",
+    "focus": "Repaso semanal",
+    "exercises": [
+      "Juega una partida lenta",
+      "Haz 10 puzzles de tu tema más flojo"
+    ]
+  },
+  {
+    "day": 50,
+    "month": 2,
+    "week": 8,
+    "title": "Táctica por temas: horquillas",
+    "type": "práctica",
+    "lesson": "Hoy solo horquillas: el caballo y la dama son tus herramientas. 20 minutos de puzzles de horquilla, en orden.",
+    "focus": "Tema: horquillas",
+    "exercises": [
+      "20 minutos de puzzles de horquilla",
+      "Juega buscando horquillas"
+    ]
+  },
+  {
+    "day": 51,
+    "month": 2,
+    "week": 8,
+    "title": "Táctica por temas: piezas atrapadas",
+    "type": "práctica",
+    "lesson": "Hoy solo piezas atrapadas: alfiles sin salida y caballos en la esquina. Si una pieza no tiene casillas, es tuya.",
+    "focus": "Tema: piezas atrapadas",
+    "exercises": [
+      "20 minutos de puzzles de piezas atrapadas",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 52,
+    "month": 2,
+    "week": 8,
+    "title": "Tus errores de ataque",
+    "type": "lección",
+    "lesson": "Revisa tus análisis del mes: ¿qué error de ataque repites? ¿Sacrificas sin calcular? ¿Atacas sin centro? Hoy trabajas solo eso.",
+    "focus": "Tu error de ataque",
+    "exercises": [
+      "Revisa 3 análisis del mes",
+      "15 puzzles de ese tema"
+    ]
+  },
+  {
+    "day": 53,
+    "month": 2,
+    "week": 8,
+    "title": "Partida modelo: ataque al rey",
+    "type": "práctica",
+    "lesson": "Estudia una partida modelo de ataque al rey y repite sus 20 primeras jugadas. Fíjate en cuándo se cumplen las 4 condiciones del sacrificio.",
+    "focus": "Partida modelo",
+    "exercises": [
+      "Repite la partida modelo 2 veces",
+      "Juega una rápida con su plan"
+    ]
+  },
+  {
+    "day": 54,
+    "month": 2,
+    "week": 8,
+    "title": "Jugar contra el motor: nivel 1200",
+    "type": "práctica",
+    "lesson": "Juega contra Stockfish limitado: tu objetivo no es ganar, es llegar al medio juego con tu plan y no colgar piezas. Si cuelgas una, la partida se acabó.",
+    "focus": "Sin colgar piezas",
+    "exercises": [
+      "Partida contra el motor sin colgar",
+      "Anota tus dos errores"
+    ]
+  },
+  {
+    "day": 55,
+    "month": 2,
+    "week": 8,
+    "title": "El chequeo antes de cada jugada",
+    "type": "lección",
+    "lesson": "Repaso del chequeo en dos pasos antes de mover y de las 4 condiciones antes de sacrificar. Dos hábitos que ya son tuyos si los practicaste.",
+    "focus": "Dos hábitos",
+    "exercises": [
+      "Juega una lenta con los dos chequeos",
+      "Puzzle: mate en 3"
+    ]
+  },
+  {
+    "day": 56,
+    "month": 2,
+    "week": 8,
+    "title": "Fin del mes 2: examen",
+    "type": "repaso",
+    "lesson": "Mes 2 hecho: atacas al rey con centro, calculas sacrificios y defiendes con cabeza. El mes 3 son los finales: tu punto débil, y por eso el último mes.",
+    "focus": "Examen del mes 2",
+    "exercises": [
+      "Juega una partida lenta aplicando todo",
+      "Escribe qué mejoró en tu juego"
+    ]
+  },
+  {
+    "day": 57,
+    "month": 3,
+    "week": 9,
+    "title": "La oposición: la regla de oro",
+    "type": "lección",
+    "lesson": "En finales de rey y peón, la oposición manda: reyes enfrentados con una casilla entre ellos, y el que no mueve gana. Apréndela hoy y no la olvides nunca.",
+    "focus": "Oposición directa",
+    "exercises": [
+      "Practica la oposición contra el motor",
+      "Puzzle: final de rey y peón"
+    ]
+  },
+  {
+    "day": 58,
+    "month": 3,
+    "week": 9,
+    "title": "Casillas clave del peón",
+    "type": "lección",
+    "lesson": "Cada peón tiene casillas clave: si tu rey llega a una, el peón corona. Con peón en la 6ª, las casillas clave son las 3 de delante. Calcula siempre por casillas clave.",
+    "focus": "Casillas clave",
+    "exercises": [
+      "Estudia 3 finales de peón",
+      "Juega un final contra el motor"
+    ]
+  },
+  {
+    "day": 59,
+    "month": 3,
+    "week": 9,
+    "title": "El peón pasado",
+    "type": "táctica",
+    "lesson": "Un peón pasado es una amenaza constante: tu rival tiene que frenarlo con su rey, y mientras, tú ganas en el otro flanco. Avanza tu pasado y ataca por el otro lado.",
+    "focus": "Peón pasado",
+    "exercises": [
+      "10 puzzles de finales",
+      "Juega un final con peón pasado"
+    ]
+  },
+  {
+    "day": 60,
+    "month": 3,
+    "week": 9,
+    "title": "Rey activo en el final",
+    "type": "lección",
+    "lesson": "En el final, el rey es una pieza más: llévalo al centro. El que tiene el rey activo gana los finales de peones; el que lo esconde, los pierde.",
+    "focus": "Activar el rey",
+    "exercises": [
+      "Juega 2 finales contra el motor",
+      "Revisa un final tuyo: ¿activaste el rey?"
+    ]
+  },
+  {
+    "day": 61,
+    "month": 3,
+    "week": 9,
+    "title": "Zugzwang: cuando mover pierde",
+    "type": "lección",
+    "lesson": "Zugzwang es que cualquier jugada empeora tu posición. En finales de peón es decisivo: pon a tu rival en zugzwang y su peón cae solo.",
+    "focus": "Zugzwang",
+    "exercises": [
+      "Estudia un final con zugzwang",
+      "Puzzle: final"
+    ]
+  },
+  {
+    "day": 62,
+    "month": 3,
+    "week": 9,
+    "title": "Finales de peón en tus partidas",
+    "type": "práctica",
+    "lesson": "Busca un final de peón de tus partidas y juégalo contra el motor desde el principio. Si lo pierdes, repítelo hasta ganarlo.",
+    "focus": "Repetir hasta ganar",
+    "exercises": [
+      "Repite tu final 3 veces",
+      "Anota qué aprendiste"
+    ]
+  },
+  {
+    "day": 63,
+    "month": 3,
+    "week": 9,
+    "title": "Repaso: rey y peón",
+    "type": "repaso",
+    "lesson": "Oposición, casillas clave, peón pasado, rey activo, zugzwang. Cinco ideas que deciden los finales de peón. Repásalas con el tablero delante.",
+    "focus": "Cinco ideas",
+    "exercises": [
+      "Juega un final contra el motor",
+      "Haz 10 puzzles de finales"
+    ]
+  },
+  {
+    "day": 64,
+    "month": 3,
+    "week": 10,
+    "title": "La torre detrás del peón",
+    "type": "lección",
+    "lesson": "La regla de oro de los finales de torre: la torre va detrás del peón pasado, tuyo o rival. Detrás apoya el avance; delante lo frena.",
+    "focus": "Torre detrás",
+    "exercises": [
+      "Practica la posición Lucena",
+      "Puzzle: final de torre"
+    ]
+  },
+  {
+    "day": 65,
+    "month": 3,
+    "week": 10,
+    "title": "La posición Lucena",
+    "type": "lección",
+    "lesson": "Lucena es el final ganado con torre y peón: construyes el puente con la torre para que tu rey se esconda del jaque. Apréndela jugada a jugada.",
+    "focus": "El puente de Lucena",
+    "exercises": [
+      "Repite Lucena 5 veces contra el motor",
+      "Explícala en voz alta"
+    ]
+  },
+  {
+    "day": 66,
+    "month": 3,
+    "week": 10,
+    "title": "La posición Philidor",
+    "type": "lección",
+    "lesson": "Philidor es el final que se defiende: torre en la sexta fila, rey delante del peón, y jaques laterales. Con ella salvas finales que parecían perdidos.",
+    "focus": "Defensa Philidor",
+    "exercises": [
+      "Repite Philidor 5 veces contra el motor",
+      "Puzzle: final"
+    ]
+  },
+  {
+    "day": 67,
+    "month": 3,
+    "week": 10,
+    "title": "Torres activas",
+    "type": "táctica",
+    "lesson": "En finales de torre, la torre activa vale más que un peón: ataca peones, da jaques y corta al rey rival. No cambies tu torre activa por una pasiva.",
+    "focus": "Actividad de la torre",
+    "exercises": [
+      "Juega 2 finales de torre contra el motor",
+      "Revisa un final tuyo"
+    ]
+  },
+  {
+    "day": 68,
+    "month": 3,
+    "week": 10,
+    "title": "El final de torre en tus partidas",
+    "type": "práctica",
+    "lesson": "Busca un final de torre de tus partidas y juégalo contra el motor. Si es tablas, aprende por qué; si es ganado, aprende cómo.",
+    "focus": "Tu final de torre",
+    "exercises": [
+      "Repite tu final 3 veces",
+      "Anota la idea clave"
+    ]
+  },
+  {
+    "day": 69,
+    "month": 3,
+    "week": 10,
+    "title": "Finales: el plan completo",
+    "type": "lección",
+    "lesson": "Final de peón y final de torre, juntos: oposición, casillas clave, Lucena, Philidor. Tu punto débil ya no es un misterio: son 4 ideas y práctica.",
+    "focus": "Cuatro ideas",
+    "exercises": [
+      "Juega un final de cada tipo",
+      "Puzzle: final"
+    ]
+  },
+  {
+    "day": 70,
+    "month": 3,
+    "week": 10,
+    "title": "Repaso: finales",
+    "type": "repaso",
+    "lesson": "Si llegaste aquí, ya sabes más de finales que la mayoría de jugadores de tu nivel. Los finales se ganan con técnica, no con talento.",
+    "focus": "Repaso de finales",
+    "exercises": [
+      "Juega 2 finales contra el motor",
+      "Haz 10 puzzles de finales"
+    ]
+  },
+  {
+    "day": 71,
+    "month": 3,
+    "week": 11,
+    "title": "Tu partida más instructiva",
+    "type": "lección",
+    "lesson": "Elige tu partida más instructiva del mes y analízala jugada a jugada con el análisis: qué salió bien, qué error se repite, qué harías distinto hoy.",
+    "focus": "Análisis completo",
+    "exercises": [
+      "Analiza tu partida con Stockfish",
+      "Escribe 3 lecciones de ella"
+    ]
+  },
+  {
+    "day": 72,
+    "month": 3,
+    "week": 11,
+    "title": "Tus brillantes",
+    "type": "práctica",
+    "lesson": "Mira tus jugadas brillantes: ¿qué tenían en común? ¿Sacrificio? ¿Idea táctica? Tus brillantes dicen cómo juegas cuando juegas bien.",
+    "focus": "Tus mejores jugadas",
+    "exercises": [
+      "Revisa tus brillantes",
+      "Juega una partida buscando esa idea"
+    ]
+  },
+  {
+    "day": 73,
+    "month": 3,
+    "week": 11,
+    "title": "Tus errores graves",
+    "type": "táctica",
+    "lesson": "Mira tus errores graves: ¿son tácticos o de plan? Si son tácticos, más puzzles; si son de plan, más partidas modelo. El diagnóstico manda.",
+    "focus": "Diagnóstico de errores",
+    "exercises": [
+      "Clasifica tus últimos 5 errores graves",
+      "15 puzzles del tema que salga"
+    ]
+  },
+  {
+    "day": 74,
+    "month": 3,
+    "week": 11,
+    "title": "Revisión por aperturas",
+    "type": "lección",
+    "lesson": "Mira tus partidas por apertura: ¿en qué estructura ganas más? ¿En cuál pierdes? Tu repertorio se ajusta con datos, no con gustos.",
+    "focus": "Datos, no gustos",
+    "exercises": [
+      "Revisa tus partidas por apertura",
+      "Anota tu mejor y tu peor estructura"
+    ]
+  },
+  {
+    "day": 75,
+    "month": 3,
+    "week": 11,
+    "title": "Revisión por rival",
+    "type": "práctica",
+    "lesson": "Mira contra qué Elo ganas y contra cuál pierdes: si pierdes contra 800-1000, el problema es táctico; si ganas a 1000 y pierdes a 1400, el problema es de plan.",
+    "focus": "Por rango de Elo",
+    "exercises": [
+      "Revisa tus partidas por Elo del rival",
+      "Anota tu conclusión"
+    ]
+  },
+  {
+    "day": 76,
+    "month": 3,
+    "week": 11,
+    "title": "Tu plan de mejora",
+    "type": "lección",
+    "lesson": "Con todo lo revisado, escribe tu plan de mejora en 3 líneas: qué vas a practicar, cuánto tiempo al día y cómo sabrás que mejoró. Sin plan, la revisión se olvida.",
+    "focus": "Plan en 3 líneas",
+    "exercises": [
+      "Escribe tu plan de mejora",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 77,
+    "month": 3,
+    "week": 11,
+    "title": "Repaso: conocerte",
+    "type": "repaso",
+    "lesson": "Esta semana te conociste como jugador: tus brillantes, tus errores, tus estructuras. Eso vale más que 100 partidas sin revisar.",
+    "focus": "Conocerte",
+    "exercises": [
+      "Juega una partida lenta",
+      "Haz 10 puzzles mezclados"
+    ]
+  },
+  {
+    "day": 78,
+    "month": 3,
+    "week": 12,
+    "title": "Tu repertorio completo",
+    "type": "lección",
+    "lesson": "Repite tu repertorio entero: Gambito de Dama con blancas, Eslava con negras, y tu respuesta a 1.e4. Si sale solo, es tuyo para siempre.",
+    "focus": "Repertorio completo",
+    "exercises": [
+      "Repite cada línea 5 veces",
+      "Juega 2 rápidas con tu repertorio"
+    ]
+  },
+  {
+    "day": 79,
+    "month": 3,
+    "week": 12,
+    "title": "El chequeo, siempre",
+    "type": "táctica",
+    "lesson": "El chequeo en dos pasos antes de mover y las 4 condiciones antes de sacrificar: repásalos hoy como el primer día. Son tus dos hábitos.",
+    "focus": "Dos hábitos",
+    "exercises": [
+      "Juega 3 partidas lentas con los chequeos",
+      "Puzzle: mate en 3"
+    ]
+  },
+  {
+    "day": 80,
+    "month": 3,
+    "week": 12,
+    "title": "Táctica por temas: repaso",
+    "type": "práctica",
+    "lesson": "Hoy un poco de cada tema: horquillas, clavadas, sacrificios y mates. 30 minutos de táctica mezclada, como en una partida real.",
+    "focus": "Táctica mezclada",
+    "exercises": [
+      "30 minutos de puzzles mezclados",
+      "Anota tu tema más flojo"
+    ]
+  },
+  {
+    "day": 81,
+    "month": 3,
+    "week": 12,
+    "title": "Finales: repaso final",
+    "type": "lección",
+    "lesson": "Lucena, Philidor, oposición y casillas clave: repásalos con el tablero. Si puedes explicar los 4 sin mirar, los finales son tuyos.",
+    "focus": "Cuatro ideas",
+    "exercises": [
+      "Explica los 4 finales en voz alta",
+      "Juega un final de cada tipo"
+    ]
+  },
+  {
+    "day": 82,
+    "month": 3,
+    "week": 12,
+    "title": "Tu mejor partida del plan",
+    "type": "práctica",
+    "lesson": "Juega tu mejor partida del plan: lenta, con tu repertorio, tu chequeo y tu plan. No importa el resultado: importa jugar como entrenaste.",
+    "focus": "Tu mejor partida",
+    "exercises": [
+      "Partida lenta con todo lo aprendido",
+      "Analízala después"
+    ]
+  },
+  {
+    "day": 83,
+    "month": 3,
+    "week": 12,
+    "title": "Qué sigue después de los 84 días",
+    "type": "lección",
+    "lesson": "Después del plan: 15-30 minutos de táctica al día, una partida lenta a la semana con revisión, y un tema nuevo cada mes. El plan termina; el entrenamiento no.",
+    "focus": "Mantener el nivel",
+    "exercises": [
+      "Escribe tu rutina semanal",
+      "Puzzle: mate en 2"
+    ]
+  },
+  {
+    "day": 84,
+    "month": 3,
+    "week": 12,
+    "title": "Día 84: lo lograste",
+    "type": "repaso",
+    "lesson": "84 días. Gambito de Dama, ataque al rey, sacrificios calculados, defensa sólida y finales. No eres el mismo jugador del día 1: revísalo en tus partidas y celébralo.",
+    "focus": "Fin del plan",
+    "exercises": [
+      "Juega una partida para celebrar",
+      "Escribe qué cambió en tu juego"
+    ]
+  }
+]
